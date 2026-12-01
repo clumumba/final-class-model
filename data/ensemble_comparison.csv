@@ -1,0 +1,7 @@
+Model,Split,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Soft Voting Classifier,Validation,0.8,0.0,0.0,0.0,0.5320333333333332
+Soft Voting Classifier,Test,0.8,0.0,0.0,0.0,0.4748833333333333
+Average Probability Ensemble,Validation,0.8,0.0,0.0,0.0,0.5320333333333332
+Average Probability Ensemble,Test,0.8,0.0,0.0,0.0,0.4748833333333333
+Approximate Bayesian Model Averaging,Validation,0.8,0.0,0.0,0.0,0.5182694444444444
+Approximate Bayesian Model Averaging,Test,0.8,0.0,0.0,0.0,0.4738861111111111

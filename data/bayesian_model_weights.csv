@@ -1,0 +1,4 @@
+Model,OOF log predictive evidence,Approx. posterior model weight
+Random Forest Classifier,-3856.2369325967084,1.1470974001132658e-152
+K-Nearest Neighbors Classifier,-15314.909964762217,0.0
+Support Vector Classifier (linear SVC),-3506.3812332134294,1.0
